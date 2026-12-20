@@ -1,1578 +1,971 @@
 
-<!DOCTYPE html>
-<html lang="en">
+<main class="main" id="notable-projects">
 
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- INTRODUCTION -->
 
-  <title>Notable Projects | The Good Earth School</title>
-
-  <meta name="description" content="Notable projects by The Good Earth School, including makerspaces, youth-led sustainability, community upcycling and forum theatre in Singapore.">
-  <meta property="og:title" content="Notable Projects | The Good Earth School">
-  <meta property="og:description" content="Explore our work with schools, universities, youth groups and communities in Singapore.">
-  <meta property="og:image" content="assets/img/edu.png">
-  <meta name="google-site-verification" content="SLOowdwNVGL_ZfBDJ6ufd3YwCEL0C_NyxzTiWFFtkxk">
-
-  <!-- Favicons -->
-  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
-  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
-  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
-  <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png">
-  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
-  <link rel="shortcut icon" href="/favicon.ico">
-  <link rel="manifest" href="/site.webmanifest">
-  <meta name="theme-color" content="#ffffff">
-
-  <!-- Fonts -->
-  <link href="https://fonts.googleapis.com" rel="preconnect">
-  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
-
-  <!-- Vendor CSS -->
-  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
-  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
-  <link href="assets/vendor/aos/aos.css" rel="stylesheet">
-  <link href="assets/vendor/animate.css/animate.min.css" rel="stylesheet">
-  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
-  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
-  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css" rel="stylesheet">
-
-  <!-- Main CSS -->
-  <link href="assets/css/main.css" rel="stylesheet">
-
-  <!-- =======================================================
-  Template Name: Selecao
-  Template URL: https://bootstrapmade.com/selecao-bootstrap-template/
-  Author: BootstrapMade.com
-  License: https://bootstrapmade.com/license/
-  ======================================================== -->
-
-  <style>
-
-    /* =====================================================
-       NOTABLE PROJECTS: PAGE STYLING
-    ===================================================== */
-
-    #notable-projects {
-      color: #0d3d14;
-    }
-
-    .doing-good-section-title,
-    .doing-good-gallery-heading,
-    .doing-good-card h3,
-    .doing-good-card h4 {
-      color: #0d3d14 !important;
-      font-family: var(--heading-font, inherit);
-    }
-
-    .doing-good-section-title {
-      font-size: clamp(1.8rem, 3.3vw, 2.6rem);
-      font-weight: 700;
-      margin-bottom: 0.7rem;
-      scroll-margin-top: 100px;
-    }
-
-    .doing-good-new-section {
-      padding: 0;
-      border: 0;
-      background: #ffffff;
-    }
-
-    #notable-projects .doing-good-new-section .container {
-      padding: 38px 50px;
-    }
-
-    #notable-projects .projects-intro .container {
-      padding-bottom: 8px;
-    }
-
-    .doing-good-intro {
-      margin-bottom: 32px;
-      line-height: 1.7;
-    }
-
-    .doing-good-intro p {
-      margin-bottom: 12px;
-    }
-
-    /* =====================================================
-       MAIN PROJECT CARD
-    ===================================================== */
-
-    #notable-projects .doing-good-card {
-      display: grid;
-      grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr);
-      align-items: center;
-      gap: clamp(20px, 4vw, 40px);
-      border: 1px solid #dce2da;
-      border-radius: 10px;
-      padding: clamp(18px, 3vw, 28px);
-      margin: 25px 0 36px;
-      background: #ffffff;
-      box-shadow: none;
-    }
-
-    #notable-projects .doing-good-card h3 {
-      font-size: clamp(1.25rem, 2.3vw, 1.75rem);
-      margin: 0 0 16px;
-    }
-
-    .doing-good-card h4 {
-      font-size: 1.05rem;
-      font-weight: 700;
-      margin: 20px 0 8px;
-    }
-
-    .doing-good-card ul {
-      padding-left: 1.25rem;
-      line-height: 1.7;
-    }
-
-    .doing-good-card p {
-      line-height: 1.7;
-    }
-
-    /* =====================================================
-       PROJECT IMAGES AND PLACEHOLDERS
-    ===================================================== */
-
-    .doing-good-image-placeholder,
-    .doing-good-gallery-placeholder {
-      width: 100%;
-      aspect-ratio: 1 / 1;
-      background: #e8f0e5;
-      border: 1px dashed #b5c5b0;
-      border-radius: 5px;
-      color: #365b38;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      text-align: center;
-      padding: 16px;
-      gap: 6px;
-    }
-
-    .doing-good-placeholder-label {
-      font-weight: 600;
-      font-size: 0.95rem;
-    }
-
-    .doing-good-placeholder-hint {
-      font-size: 0.83rem;
-      opacity: 0.8;
-    }
-
-    #notable-projects .project-photo {
-      position: relative;
-      overflow: hidden;
-      width: 100%;
-      max-width: none;
-    }
-
-    #notable-projects .project-photo img {
-      position: absolute;
-      inset: 0;
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      border-radius: 5px;
-    }
-
-    #notable-projects .project-photo img[hidden] {
-      display: none !important;
-    }
-
-    #notable-projects .project-photo.has-photo {
-      border: 0;
-    }
-
-    #notable-projects .project-photo.has-photo span {
-      visibility: hidden;
-    }
-
-    /* =====================================================
-       PROJECT GALLERY
-    ===================================================== */
-
-    .doing-good-gallery {
-      margin-top: 30px;
-    }
-
-    .doing-good-gallery-heading {
-      font-size: clamp(1.5rem, 2.5vw, 2rem);
-      font-weight: 700;
-      margin: 0 0 1rem;
-    }
-
-    .doing-good-gallery-intro {
-      margin-bottom: 22px;
-    }
-
-    .doing-good-gallery-grid {
-      display: grid;
-      grid-template-columns: repeat(4, minmax(0, 1fr));
-      gap: 16px;
-    }
-
-    .doing-good-gallery-placeholder {
-      padding: 10px;
-    }
-
-    /* =====================================================
-       GALLERY HOVER EFFECT
-    ===================================================== */
-
-    #notable-projects .project-gallery-item img {
-      transition: transform 0.4s ease;
-    }
-
-    #notable-projects .project-gallery-overlay {
-      position: absolute;
-      inset: 0;
-      z-index: 1;
-
-      display: flex;
-      justify-content: center;
-      align-items: center;
-
-      background: rgba(13, 61, 20, 0.85);
-      color: #ffffff;
-
-      padding: clamp(10px, 1.5vw, 20px);
-      font-size: clamp(0.8rem, 1.2vw, 1rem);
-      font-weight: 500;
-      line-height: 1.45;
-      text-align: center;
-
-      opacity: 0;
-      visibility: hidden;
-      pointer-events: none;
-
-      transition: opacity 0.3s ease,
-                  visibility 0.3s ease;
-    }
-
-    #notable-projects .project-gallery-item.has-photo:hover .project-gallery-overlay,
-    #notable-projects .project-gallery-item.has-photo:focus .project-gallery-overlay {
-      opacity: 1;
-      visibility: visible;
-    }
-
-    #notable-projects .project-gallery-item.has-photo:hover img,
-    #notable-projects .project-gallery-item.has-photo:focus img {
-      transform: scale(1.05);
-    }
-
-    #notable-projects .project-gallery-item:focus-visible {
-      outline: 3px solid #0d3d14;
-      outline-offset: 3px;
-    }
-
-    /* =====================================================
-       MOBILE RESPONSIVE LAYOUT
-    ===================================================== */
-
-    @media (max-width: 767px) {
-
-      #notable-projects .doing-good-new-section .container {
-        padding: 28px 20px;
-      }
-
-      #notable-projects .projects-intro .container {
-        padding-bottom: 8px;
-      }
-
-      #notable-projects .doing-good-card {
-        grid-template-columns: 1fr;
-      }
-
-      .doing-good-gallery-grid {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-        gap: 16px;
-      }
-
-    }
-
-    /* Captions remain visible on touchscreen devices */
-
-    @media (hover: none) {
-
-      #notable-projects .project-gallery-item.has-photo .project-gallery-overlay {
-        inset: auto 0 0;
-        opacity: 1;
-        visibility: visible;
-        padding: 10px;
-        font-size: 0.8rem;
-      }
-
-      #notable-projects .project-gallery-item.has-photo:hover img,
-      #notable-projects .project-gallery-item.has-photo:focus img {
-        transform: none;
-      }
-
-    }
-
-    @media (prefers-reduced-motion: reduce) {
-
-      #notable-projects .project-gallery-item img,
-      #notable-projects .project-gallery-overlay {
-        transition: none;
-      }
-
-      #notable-projects .project-gallery-item.has-photo:hover img,
-      #notable-projects .project-gallery-item.has-photo:focus img {
-        transform: none;
-      }
-
-    }
-#notable-projects .project-gallery-item {
-  position: relative;
-  overflow: hidden;
-  cursor: pointer;
-}
-
-#notable-projects .project-gallery-overlay {
-  position: absolute;
-  inset: 0;
-  z-index: 10;
-  background: rgba(13, 61, 20, 0.85);
-  color: white !important;
-  opacity: 0;
-  visibility: hidden;
-  transition: opacity 0.3s ease;
-}
-
-#notable-projects .project-gallery-item:hover .project-gallery-overlay,
-#notable-projects .project-gallery-item:focus-within .project-gallery-overlay {
-  opacity: 1 !important;
-  visibility: visible !important;
-}
-
-#notable-projects .project-gallery-item:hover img {
-  transform: scale(1.05);
-}
-  </style>
-
-</head>
-
-<body class="index-page">
-
-  <div class="littlegreengardians">
-
-    <!-- =====================================================
-         HEADER
-    ===================================================== -->
-
-    <header id="header" class="header d-flex align-items-center">
-      <div class="container-fluid container-xl position-relative d-flex align-items-center justify-content-between">
-
-        <a href="index.html" class="logo d-flex align-items-center">
-          <img src="assets/img/tgeslogo.png" alt="The Good Earth School">
-        </a>
-
-        <nav id="navmenu" class="navmenu">
-          <ul>
-
-            <li><a href="index.html">Home</a></li>
-
-            <li><a href="ourstory.html">Our Story</a></li>
-
-            <li>
-              <a href="projects.html" class="active" aria-current="page">
-                Notable Projects
-              </a>
-            </li>
-
-            <li class="dropdown">
-
-              <a href="#">
-                <span>What We Do</span>
-                <i class="bi bi-chevron-down toggle-dropdown"></i>
-              </a>
-
-              <ul>
-
-                <li class="dropdown">
-
-                  <a href="https://thegoodearthschool.org/environment.html">
-                    <span>For The Environment</span>
-                    <i class="bi bi-chevron-down toggle-dropdown"></i>
-                  </a>
-
-                  <ul>
-                    <li><a href="preschool_programmes.html">Little Green Heroes</a></li>
-                    <li><a href="primary_programmes.html">Children's Voices for Biodiversity</a></li>
-                    <li><a href="youth_for_a_green_future.html">Youth for a Green Future</a></li>
-                    <li><a href="green_wisdom.html">Green Wisdom</a></li>
-                  </ul>
-
-                </li>
-
-                <li>
-                  <a href="animalallies.html" target="_blank">
-                    For The Animals
-                  </a>
-                </li>
-
-                <li class="dropdown">
-
-                  <a href="#">
-                    <span>For Fellow Humans</span>
-                    <i class="bi bi-chevron-down toggle-dropdown"></i>
-                  </a>
-
-                  <ul>
-                    <li><a href="sus_living.html">Sustainable Living</a></li>
-                    <li><a href="volunteer.html">Doing good, Together.</a></li>
-                  </ul>
-
-                </li>
-
-              </ul>
-
-            </li>
-
-          </ul>
-
-          <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
-
-        </nav>
-
-      </div>
-    </header>
-
-    <!-- =====================================================
-         HERO SECTION
-    ===================================================== -->
-
-    <section id="hero" class="hero section" style="background-color: #0d3d1400; color: white;">
-
-      <div id="hero-carousel" class="container carousel carousel-fade"
-           data-bs-interval="5000" data-bs-ride="carousel">
-
-        <div class="carousel-container">
-
-          <h1 class="animate__animated animate__fadeInDown"
-              style="color: white; font-size: 9vw;">
-            Notable Projects
-          </h1>
-
-          <br><br>
-
-          <table>
-            <tr>
-              <td><i class="fa" style="font-size:20px;">&#xf015;</i></td>
-              <td><a href="index.html" style="color:white;">Home</a></td>
-              <td><span style="font-size:20px;">&#11208;</span></td>
-              <td>Notable Projects</td>
-            </tr>
-          </table>
-
-        </div>
-
-      </div>
-
-    </section>
-
-  </div>
-
-  <main class="main" id="notable-projects">
-
-    <!-- =====================================================
-         INTRODUCTION
-    ===================================================== -->
-
-    <section class="doing-good-new-section projects-intro">
-
-      <div class="container">
-
-        <h2 class="doing-good-section-title">
-          From Learning to Doing
-        </h2>
-
-        <p>At The Good Earth School, we believe that sustainability education extends beyond the classroom. Through our collaborations with educational institutions, youth groups and community partners, we seek to create opportunities for people to put their learning into practice and contribute to the communities around them.</p>
-
-        <p>Here are some of the projects that reflect our work across environmental education, youth development and community engagement.</p>
-
-      </div>
-
-    </section>
-
-    <!-- =====================================================
-         PROJECT 01: ITE COLLEGE EAST
-    ===================================================== -->
-
-    <section class="doing-good-new-section" id="project-ite">
-
-      <div class="container">
-
-        <h2 class="doing-good-section-title">
-          01. Plastic Micro-Recycling Zone at ITE College East's Makerspace
-        </h2>
-
-        <div class="doing-good-intro">
-
-          <p>We worked with ITE College East to set up a plastic micro-recycling zone, providing a space for students to explore what happens to plastic waste and how it can be given a second life.</p>
-
-          <p>The project kicked off with a faculty-wide engagement involving 42 classes. Each class participated in a 35-minute educational session combining an introductory talk with hands-on experiences using hand-crank extruders and arbor injectors to create carabiners, pens, plant pots and medals, with the medals designed in-house by ITE College East's School of Mechanical Engineering team.</p>
-
-          <p>The space was subsequently opened to all students, who could drop by and engage with our educators to learn more about plastic recycling. The initiative brings sustainability education onto campus, connecting classroom learning with hands-on opportunities to rethink waste, materials and everyday consumption.</p>
-
-        </div>
-
-        <div class="doing-good-card">
-
-          <div class="doing-good-image-placeholder project-photo">
-
-            <span class="doing-good-placeholder-label">Project image</span>
-            <span class="doing-good-placeholder-hint">ITE College East</span>
-
-        <img src="assets/img/itecemakerspace.webp"
-     alt="ITE College East Makerspace"
-     aria-describedby="ite2-caption"
-     onload="this.parentElement.classList.add('has-photo')"
-     onerror="this.hidden=true">
-
-          </div>
-
-          <div class="doing-good-card-content">
-
-            <h3>From Plastic Waste to New Possibilities</h3>
-
-            <p>More than a space for making things, the makerspace is intended to support practical learning about the circular economy and encourage students to take ownership of environmental action.</p>
-
-            <h4>Project Focus</h4>
-
-            <ul>
-              <li>Plastic recycling and the circular economy</li>
-              <li>Hands-on learning and creative problem-solving</li>
-              <li>Student ownership of campus sustainability</li>
-            </ul>
-
-            <h4>Activities and Participation</h4>
-
-            <p>Students explored small-scale plastic recycling through educational talks and hands-on making sessions, followed by opportunities to visit the micro-recycling zone and interact with our educators.</p>
-
-          </div>
-
-        </div>
-
-        <!-- ITE GALLERY -->
-
-        <div class="doing-good-gallery">
-
-          <h3 class="doing-good-gallery-heading">Gallery</h3>
-
-          <p class="doing-good-gallery-intro">
-            A look at the makerspace, its development and practical learning opportunities.
-          </p>
-
-          <div class="doing-good-gallery-grid">
-
-            <!-- Photo 1 -->
-
-            <div class="doing-good-gallery-placeholder project-photo project-gallery-item">
-
-              <span class="doing-good-placeholder-label">Photo 1</span>
-              <span class="doing-good-placeholder-hint">ITE College East</span>
-
-              <img src="assets/img/ite1.webp"
-                   alt="ITE College East plastic recycling gallery photo 1"
-                   aria-describedby="ite1-caption"
-                   loading="lazy" hidden
-                   onload="this.hidden=false; this.parentElement.classList.add('has-photo'); this.parentElement.tabIndex=0"
-                   onerror="this.hidden=true">
-
-              <div class="project-gallery-overlay" id="ite1-caption">
-                Exploring how plastic waste can be given a second life.
-              </div>
-
-            </div>
-
-            <!-- Photo 2 -->
-
-            <div class="doing-good-gallery-placeholder project-photo project-gallery-item">
-
-              <span class="doing-good-placeholder-label">Photo 2</span>
-              <span class="doing-good-placeholder-hint">ITE College East</span>
-
-              <img src="assets/img/ite2.webp"
-                   alt="ITE College East plastic recycling gallery photo 2"
-                   aria-describedby="ite2-caption"
-                   loading="lazy" hidden
-                   onload="this.hidden=false; this.parentElement.classList.add('has-photo'); this.parentElement.tabIndex=0"
-                   onerror="this.hidden=true">
-
-              <div class="project-gallery-overlay" id="ite2-caption">
-                Hands-on learning with small-scale plastic recycling equipment.
-              </div>
-
-            </div>
-
-            <!-- Photo 3 -->
-
-            <div class="doing-good-gallery-placeholder project-photo project-gallery-item">
-
-              <span class="doing-good-placeholder-label">Photo 3</span>
-              <span class="doing-good-placeholder-hint">ITE College East</span>
-
-              <img src="assets/img/ite3.webp"
-                   alt="ITE College East plastic recycling gallery photo 3"
-                   aria-describedby="ite3-caption"
-                   loading="lazy" hidden
-                   onload="this.hidden=false; this.parentElement.classList.add('has-photo'); this.parentElement.tabIndex=0"
-                   onerror="this.hidden=true">
-
-              <div class="project-gallery-overlay" id="ite3-caption">
-                Turning recovered plastic into useful everyday products.
-              </div>
-
-            </div>
-
-            <!-- Photo 4 -->
-
-            <div class="doing-good-gallery-placeholder project-photo project-gallery-item">
-
-              <span class="doing-good-placeholder-label">Photo 4</span>
-              <span class="doing-good-placeholder-hint">ITE College East</span>
-
-              <img src="assets/img/ite4.webp"
-                   alt="ITE College East plastic recycling gallery photo 4"
-                   aria-describedby="ite4-caption"
-                   loading="lazy" hidden
-                   onload="this.hidden=false; this.parentElement.classList.add('has-photo'); this.parentElement.tabIndex=0"
-                   onerror="this.hidden=true">
-
-              <div class="project-gallery-overlay" id="ite4-caption">
-                Making sustainability education accessible to students on campus.
-              </div>
-
-            </div>
-
-          </div>
-
-        </div>
-
-      </div>
-
-    </section>
-
-    <!-- =====================================================
-         PROJECT 02: JAMES COOK UNIVERSITY MAKERSPACE
-    ===================================================== -->
-
-    <section class="doing-good-new-section" id="project-jcu">
-
-      <div class="container">
-
-        <h2 class="doing-good-section-title">
-          02. Sustainability Makerspace at James Cook University Singapore
-        </h2>
-
-        <div class="doing-good-intro">
-
-          <p>At James Cook University Singapore, we supported the setting up of a makerspace to bring sustainability education and hands-on making into the university setting.</p>
-
-          <p>The space is intended to encourage students to rethink the materials they use, explore ways of reducing waste and put their ideas into practice.</p>
-          <p>Afterwhich, the students brought their learning out of the campus, to the community!</p>
-
-        </div>
-
-        <div class="doing-good-card">
-
-          <div class="doing-good-image-placeholder project-photo">
-
-            <span class="doing-good-placeholder-label">Project image</span>
-            <span class="doing-good-placeholder-hint">JCU Makerspace</span>
-
-            <img src="assets/img/jcum.webp"
-                 alt="Sustainability Makerspace at James Cook University Singapore"
-                 loading="lazy" hidden
-                 onload="this.hidden=false; this.parentElement.classList.add('has-photo')"
-                 onerror="this.hidden=true">
-
-          </div>
-
-          <div class="doing-good-card-content">
-
-            <h3>Creating Space for Sustainable Ideas</h3>
-
-            <p>By providing a space for experimentation and collaboration, the makerspace creates opportunities for students to connect environmental learning with practical action.</p>
-
-            <h4>Project Focus</h4>
-
-            <ul>
-              <li>Sustainable making and resource recovery</li>
-              <li>Student-led experimentation and collaboration</li>
-              <li>Practical environmental education on campus</li>
-            </ul>
-
-            <h4>Activities and Participation</h4>
-
-            <p>The project supports the development of a shared learning space where students can explore sustainable materials, upcycling and ideas for campus initiatives.</p>
-
-          </div>
-
-        </div>
-
-        <!-- JCU MAKERSPACE GALLERY -->
-
-        <div class="doing-good-gallery">
-
-          <h3 class="doing-good-gallery-heading">Gallery</h3>
-
-          <p class="doing-good-gallery-intro">
-            A look at the development of the makerspace and its role in campus learning.
-          </p>
-
-          <div class="doing-good-gallery-grid">
-
-            <div class="doing-good-gallery-placeholder project-photo project-gallery-item">
-
-              <span class="doing-good-placeholder-label">Photo 1</span>
-              <span class="doing-good-placeholder-hint">JCU Makerspace</span>
-
-              <img src="assets/img/jcu1.webp"
-                   alt="JCU Makerspace gallery photo 1"
-                   aria-describedby="jcu1-caption"
-                   loading="lazy" hidden
-                   onload="this.hidden=false; this.parentElement.classList.add('has-photo'); this.parentElement.tabIndex=0"
-                   onerror="this.hidden=true">
-
-              <div class="project-gallery-overlay" id="jcu1-caption">
-                Creating a shared space for sustainable making.
-              </div>
-
-            </div>
-
-            <div class="doing-good-gallery-placeholder project-photo project-gallery-item">
-
-              <span class="doing-good-placeholder-label">Photo 2</span>
-              <span class="doing-good-placeholder-hint">JCU Makerspace</span>
-
-              <img src="assets/img/jcu2.webp"
-                   alt="JCU Makerspace gallery photo 2"
-                   aria-describedby="jcu2-caption"
-                   loading="lazy" hidden
-                   onload="this.hidden=false; this.parentElement.classList.add('has-photo'); this.parentElement.tabIndex=0"
-                   onerror="this.hidden=true">
-
-              <div class="project-gallery-overlay" id="jcu2-caption">
-                Exploring resource recovery and upcycling.
-              </div>
-
-            </div>
-
-            <div class="doing-good-gallery-placeholder project-photo project-gallery-item">
-
-              <span class="doing-good-placeholder-label">Photo 3</span>
-              <span class="doing-good-placeholder-hint">JCU Makerspace</span>
-
-              <img src="assets/img/jcu3.webp"
-                   alt="JCU Makerspace gallery photo 3"
-                   aria-describedby="jcu3-caption"
-                   loading="lazy" hidden
-                   onload="this.hidden=false; this.parentElement.classList.add('has-photo'); this.parentElement.tabIndex=0"
-                   onerror="this.hidden=true">
-
-              <div class="project-gallery-overlay" id="jcu3-caption">
-                Connecting environmental education with practical learning.
-              </div>
-
-            </div>
-
-            <div class="doing-good-gallery-placeholder project-photo project-gallery-item">
-
-              <span class="doing-good-placeholder-label">Photo 4</span>
-              <span class="doing-good-placeholder-hint">JCU Makerspace</span>
-
-              <img src="assets/img/jcu4.webp"
-                   alt="JCU Makerspace gallery photo 4"
-                   aria-describedby="jcu4-caption"
-                   loading="lazy" hidden
-                   onload="this.hidden=false; this.parentElement.classList.add('has-photo'); this.parentElement.tabIndex=0"
-                   onerror="this.hidden=true">
-
-              <div class="project-gallery-overlay" id="jcu4-caption">
-                Supporting student experimentation and collaboration.
-              </div>
-
-            </div>
-
-                   <div class="doing-good-gallery-placeholder project-photo project-gallery-item">
-
-              <span class="doing-good-placeholder-label">Photo 5</span>
-              <span class="doing-good-placeholder-hint">JCU Makerspace</span>
-
-              <img src="assets/img/jcu4.webp"
-                   alt="JCU Makerspace gallery photo 4"
-                   aria-describedby="jcu4-caption"
-                   loading="lazy" hidden
-                   onload="this.hidden=false; this.parentElement.classList.add('has-photo'); this.parentElement.tabIndex=0"
-                   onerror="this.hidden=true">
-
-              <div class="project-gallery-overlay" id="jcu4-caption">
-                Supporting student experimentation and collaboration.
-              </div>
-
-            </div>
-
-                   <div class="doing-good-gallery-placeholder project-photo project-gallery-item">
-
-              <span class="doing-good-placeholder-label">Photo 6</span>
-              <span class="doing-good-placeholder-hint">JCU Makerspace</span>
-
-              <img src="assets/img/jcu4.webp"
-                   alt="JCU Makerspace gallery photo 4"
-                   aria-describedby="jcu4-caption"
-                   loading="lazy" hidden
-                   onload="this.hidden=false; this.parentElement.classList.add('has-photo'); this.parentElement.tabIndex=0"
-                   onerror="this.hidden=true">
-
-              <div class="project-gallery-overlay" id="jcu4-caption">
-                Supporting student experimentation and collaboration.
-              </div>
-
-            </div>
-
-                   <div class="doing-good-gallery-placeholder project-photo project-gallery-item">
-
-              <span class="doing-good-placeholder-label">Photo 7</span>
-              <span class="doing-good-placeholder-hint">JCU Makerspace</span>
-
-              <img src="assets/img/jcu4.webp"
-                   alt="JCU Makerspace gallery photo 4"
-                   aria-describedby="jcu4-caption"
-                   loading="lazy" hidden
-                   onload="this.hidden=false; this.parentElement.classList.add('has-photo'); this.parentElement.tabIndex=0"
-                   onerror="this.hidden=true">
-
-              <div class="project-gallery-overlay" id="jcu4-caption">
-                Supporting student experimentation and collaboration.
-              </div>
-
-            </div>
-
-                   <div class="doing-good-gallery-placeholder project-photo project-gallery-item">
-
-              <span class="doing-good-placeholder-label">Photo 8</span>
-              <span class="doing-good-placeholder-hint">JCU Makerspace</span>
-
-              <img src="assets/img/jcu4.webp"
-                   alt="JCU Makerspace gallery photo 4"
-                   aria-describedby="jcu4-caption"
-                   loading="lazy" hidden
-                   onload="this.hidden=false; this.parentElement.classList.add('has-photo'); this.parentElement.tabIndex=0"
-                   onerror="this.hidden=true">
-
-              <div class="project-gallery-overlay" id="jcu4-caption">
-                Supporting student experimentation and collaboration.
-              </div>
-
-            </div>
-
-          
-          </div>
-
-        </div>
-
-      </div>
-
-    </section>
-
-    <!-- =====================================================
-         PROJECT 03: JCU ENVIRONMENTAL CLUB
-    ===================================================== -->
-
-    <section class="doing-good-new-section" id="project-jcue">
-
-      <div class="container">
-
-        <h2 class="doing-good-section-title">
-          03. Beyond the Campus: Youth-led Environmental Action
-        </h2>
-
-        <div class="doing-good-intro">
-
-          <p>Our work with the environmental club at James Cook University Singapore extends beyond setting up a physical space. Together, we support opportunities for students to put their environmental interests into action both within and outside the campus.</p>
-
-          <p>Through these engagements, students can build confidence in sharing what they know, working with others and contributing to the wider community.</p>
-
-        </div>
-
-        <div class="doing-good-card">
-
-          <div class="doing-good-image-placeholder project-photo">
-
-            <span class="doing-good-placeholder-label">Project image</span>
-            <span class="doing-good-placeholder-hint">JCU Environmental Club</span>
-
-            <img src="assets/img/jcuem.webp"
-                 alt="JCU Environmental Club community engagements"
-                 loading="lazy" hidden
-                 onload="this.hidden=false; this.parentElement.classList.add('has-photo')"
-                 onerror="this.hidden=true">
-
-          </div>
-
-          <div class="doing-good-card-content">
-
-            <h3>Taking Sustainability into the Community</h3>
-
-            <p>The collaboration aims to support youth ownership of environmental education by giving students opportunities to take part in the planning and delivery of sustainability initiatives.</p>
-
-            <h4>Project Focus</h4>
-
-            <ul>
-              <li>Youth-led environmental action</li>
-              <li>Campus and community engagement</li>
-              <li>Leadership and peer learning</li>
-            </ul>
-
-            <h4>Activities and Participation</h4>
-
-            <p>Engagements within the university and in the wider community provide opportunities for students to share sustainable practices and encourage others to participate.</p>
-
-          </div>
-
-        </div>
-
-        <!-- JCU ENVIRONMENTAL CLUB GALLERY -->
-
-        <div class="doing-good-gallery">
-
-          <h3 class="doing-good-gallery-heading">Gallery</h3>
-
-          <p class="doing-good-gallery-intro">
-            Moments from environmental engagements on campus and in the community.
-          </p>
-
-          <div class="doing-good-gallery-grid">
-
-            <div class="doing-good-gallery-placeholder project-photo project-gallery-item">
-
-              <span class="doing-good-placeholder-label">Photo 1</span>
-              <span class="doing-good-placeholder-hint">JCU Environmental Club</span>
-
-              <img src="assets/img/jcue1.webp"
-                   alt="JCU environmental engagement gallery photo 1"
-                   aria-describedby="jcue1-caption"
-                   loading="lazy" hidden
-                   onload="this.hidden=false; this.parentElement.classList.add('has-photo'); this.parentElement.tabIndex=0"
-                   onerror="this.hidden=true">
-
-              <div class="project-gallery-overlay" id="jcue1-caption">
-                Environmental engagement within the university campus.
-              </div>
-
-            </div>
-
-            <div class="doing-good-gallery-placeholder project-photo project-gallery-item">
-
-              <span class="doing-good-placeholder-label">Photo 2</span>
-              <span class="doing-good-placeholder-hint">JCU Environmental Club</span>
-
-              <img src="assets/img/jcue2.webp"
-                   alt="JCU environmental engagement gallery photo 2"
-                   aria-describedby="jcue2-caption"
-                   loading="lazy" hidden
-                   onload="this.hidden=false; this.parentElement.classList.add('has-photo'); this.parentElement.tabIndex=0"
-                   onerror="this.hidden=true">
-
-              <div class="project-gallery-overlay" id="jcue2-caption">
-                Encouraging youth-led environmental action.
-              </div>
-
-            </div>
-
-            <div class="doing-good-gallery-placeholder project-photo project-gallery-item">
-
-              <span class="doing-good-placeholder-label">Photo 3</span>
-              <span class="doing-good-placeholder-hint">JCU Environmental Club</span>
-
-              <img src="assets/img/jcue3.webp"
-                   alt="JCU environmental engagement gallery photo 3"
-                   aria-describedby="jcue3-caption"
-                   loading="lazy" hidden
-                   onload="this.hidden=false; this.parentElement.classList.add('has-photo'); this.parentElement.tabIndex=0"
-                   onerror="this.hidden=true">
-
-              <div class="project-gallery-overlay" id="jcue3-caption">
-                Sharing sustainable practices with the wider community.
-              </div>
-
-            </div>
-
-            <div class="doing-good-gallery-placeholder project-photo project-gallery-item">
-
-              <span class="doing-good-placeholder-label">Photo 4</span>
-              <span class="doing-good-placeholder-hint">JCU Environmental Club</span>
-
-              <img src="assets/img/jcue4.webp"
-                   alt="JCU environmental engagement gallery photo 4"
-                   aria-describedby="jcue4-caption"
-                   loading="lazy" hidden
-                   onload="this.hidden=false; this.parentElement.classList.add('has-photo'); this.parentElement.tabIndex=0"
-                   onerror="this.hidden=true">
-
-              <div class="project-gallery-overlay" id="jcue4-caption">
-                Building student leadership through environmental education.
-              </div>
-
-            </div>
-
-          </div>
-
-        </div>
-
-      </div>
-
-    </section>
-
-    <!-- =====================================================
-         PROJECT 04: THE KAMPUNG STUDIO
-    ===================================================== -->
-
-    <section class="doing-good-new-section" id="project-ks">
-
-      <div class="container">
-
-        <h2 class="doing-good-section-title">
-          04. The Kampung Studio: Upcycling Community Spaces
-        </h2>
-
-        <div class="doing-good-intro">
-
-          <p>The Kampung Studio brings people of different generations together to care for shared spaces through upcycling and community art. The project explores how materials that might otherwise be discarded can be used to create something meaningful for the community.</p>
-
-          <p>Working with community partners in Singapore, we seek to create opportunities for seniors, youths and other residents to contribute their ideas, skills and time towards shared projects.</p>
-
-        </div>
-
-        <div class="doing-good-card">
-
-          <div class="doing-good-image-placeholder project-photo">
-
-            <span class="doing-good-placeholder-label">Project image</span>
-            <span class="doing-good-placeholder-hint">The Kampung Studio</span>
-
-            <img src="assets/img/ksm.webp"
-                 alt="The Kampung Studio community upcycling projects"
-                 loading="lazy" hidden
-                 onload="this.hidden=false; this.parentElement.classList.add('has-photo')"
-                 onerror="this.hidden=true">
-
-          </div>
-
-          <div class="doing-good-card-content">
-
-            <h3>Reimagining Spaces, Bringing People Together</h3>
-
-            <p>The project combines environmental sustainability with social connection, encouraging participants to see themselves as active contributors to the places they share.</p>
-
-            <h4>Project Focus</h4>
-
-            <ul>
-              <li>Intergenerational bonding and community participation</li>
-              <li>Upcycling and responsible use of materials</li>
-              <li>Care for shared community spaces</li>
-            </ul>
-
-            <h4>Activities and Participation</h4>
-
-            <p>Activities include furniture refurbishment, mural painting and community art, alongside opportunities for participants to contribute ideas and work together.</p>
-
-          </div>
-
-        </div>
-
-        <!-- THE KAMPUNG STUDIO GALLERY -->
-
-        <div class="doing-good-gallery">
-
-          <h3 class="doing-good-gallery-heading">Gallery</h3>
-
-          <p class="doing-good-gallery-intro">
-            A look at community spaces, shared making activities and the people behind the projects.
-          </p>
-
-          <div class="doing-good-gallery-grid">
-
-            <div class="doing-good-gallery-placeholder project-photo project-gallery-item">
-
-              <span class="doing-good-placeholder-label">Photo 1</span>
-              <span class="doing-good-placeholder-hint">The Kampung Studio</span>
-
-              <img src="assets/img/ks1.webp"
-                   alt="Kampung Studio gallery photo 1"
-                   aria-describedby="ks1-caption"
-                   loading="lazy" hidden
-                   onload="this.hidden=false; this.parentElement.classList.add('has-photo'); this.parentElement.tabIndex=0"
-                   onerror="this.hidden=true">
-
-              <div class="project-gallery-overlay" id="ks1-caption">
-                Giving discarded materials a new purpose.
-              </div>
-
-            </div>
-
-            <div class="doing-good-gallery-placeholder project-photo project-gallery-item">
-
-              <span class="doing-good-placeholder-label">Photo 2</span>
-              <span class="doing-good-placeholder-hint">The Kampung Studio</span>
-
-              <img src="assets/img/ks2.webp"
-                   alt="Kampung Studio gallery photo 2"
-                   aria-describedby="ks2-caption"
-                   loading="lazy" hidden
-                   onload="this.hidden=false; this.parentElement.classList.add('has-photo'); this.parentElement.tabIndex=0"
-                   onerror="this.hidden=true">
-
-              <div class="project-gallery-overlay" id="ks2-caption">
-                Exploring furniture refurbishment and creative upcycling.
-              </div>
-
-            </div>
-
-            <div class="doing-good-gallery-placeholder project-photo project-gallery-item">
-
-              <span class="doing-good-placeholder-label">Photo 3</span>
-              <span class="doing-good-placeholder-hint">The Kampung Studio</span>
-
-              <img src="assets/img/ks3.webp"
-                   alt="Kampung Studio gallery photo 3"
-                   aria-describedby="ks3-caption"
-                   loading="lazy" hidden
-                   onload="this.hidden=false; this.parentElement.classList.add('has-photo'); this.parentElement.tabIndex=0"
-                   onerror="this.hidden=true">
-
-              <div class="project-gallery-overlay" id="ks3-caption">
-                Connecting generations through shared community projects.
-              </div>
-
-            </div>
-
-            <div class="doing-good-gallery-placeholder project-photo project-gallery-item">
-
-              <span class="doing-good-placeholder-label">Photo 4</span>
-              <span class="doing-good-placeholder-hint">The Kampung Studio</span>
-
-              <img src="assets/img/ks4.webp"
-                   alt="Kampung Studio gallery photo 4"
-                   aria-describedby="ks4-caption"
-                   loading="lazy" hidden
-                   onload="this.hidden=false; this.parentElement.classList.add('has-photo'); this.parentElement.tabIndex=0"
-                   onerror="this.hidden=true">
-
-              <div class="project-gallery-overlay" id="ks4-caption">
-                Caring for shared spaces through community art.
-              </div>
-
-            </div>
-
-          </div>
-
-        </div>
-
-      </div>
-
-    </section>
-
-    <!-- =====================================================
-         PROJECT 05: FERN AND FIELD
-    ===================================================== -->
-
-    <section class="doing-good-new-section" id="project-ff">
-
-      <div class="container">
-
-        <h2 class="doing-good-section-title">
-          05. Fern and Field: Youth-led Sustainable Living
-        </h2>
-
-        <div class="doing-good-intro">
-
-          <p>In collaboration with Fern and Field, a youth ground-up group from Temasek Polytechnic, we worked with students to bring sustainable living education beyond the classroom through a series of community engagements.</p>
-
-          <p>The collaboration provides opportunities for youths to share practical knowledge, work with different communities and take ownership of environmental initiatives.</p>
-
-        </div>
-
-        <div class="doing-good-card">
-
-          <div class="doing-good-image-placeholder project-photo">
-
-            <span class="doing-good-placeholder-label">Project image</span>
-            <span class="doing-good-placeholder-hint">Fern and Field</span>
-
-            <img src="assets/img/ffm.webp"
-                 alt="Fern and Field sustainable living programmes"
-                 loading="lazy" hidden
-                 onload="this.hidden=false; this.parentElement.classList.add('has-photo')"
-                 onerror="this.hidden=true">
-
-          </div>
-
-          <div class="doing-good-card-content">
-
-            <h3>Supporting Youth Ideas and Community Action</h3>
-
-            <p>Through the programme, we hope to support young people not only in learning about sustainability, but also in becoming active contributors to their communities.</p>
-
-            <h4>Project Focus</h4>
-
-            <ul>
-              <li>Youth-led sustainable living education</li>
-              <li>Community engagement and practical learning</li>
-              <li>Youth leadership and social responsibility</li>
-            </ul>
-
-            <h4>Activities and Participation</h4>
-
-            <!-- Update the engagement number when confirmed -->
-
-            <p>Together, we conducted __ engagements through a series of sustainable living programmes, creating opportunities for participants to explore environmentally responsible everyday practices.</p>
-
-          </div>
-
-        </div>
-
-        <!-- FERN AND FIELD GALLERY -->
-
-        <div class="doing-good-gallery">
-
-          <h3 class="doing-good-gallery-heading">Gallery</h3>
-
-          <p class="doing-good-gallery-intro">
-            Highlights from the sustainable living programmes and youth-led community engagements.
-          </p>
-
-          <div class="doing-good-gallery-grid">
-
-            <div class="doing-good-gallery-placeholder project-photo project-gallery-item">
-
-              <span class="doing-good-placeholder-label">Photo 1</span>
-              <span class="doing-good-placeholder-hint">Fern and Field</span>
-
-              <img src="assets/img/ff1.webp"
-                   alt="Fern and Field gallery photo 1"
-                   aria-describedby="ff1-caption"
-                   loading="lazy" hidden
-                   onload="this.hidden=false; this.parentElement.classList.add('has-photo'); this.parentElement.tabIndex=0"
-                   onerror="this.hidden=true">
-
-              <div class="project-gallery-overlay" id="ff1-caption">
-                Sustainable living education with Fern and Field.
-              </div>
-
-            </div>
-
-            <div class="doing-good-gallery-placeholder project-photo project-gallery-item">
-
-              <span class="doing-good-placeholder-label">Photo 2</span>
-              <span class="doing-good-placeholder-hint">Fern and Field</span>
-
-              <img src="assets/img/ff2.webp"
-                   alt="Fern and Field gallery photo 2"
-                   aria-describedby="ff2-caption"
-                   loading="lazy" hidden
-                   onload="this.hidden=false; this.parentElement.classList.add('has-photo'); this.parentElement.tabIndex=0"
-                   onerror="this.hidden=true">
-
-              <div class="project-gallery-overlay" id="ff2-caption">
-                Supporting youth-led community engagement.
-              </div>
-
-            </div>
-
-            <div class="doing-good-gallery-placeholder project-photo project-gallery-item">
-
-              <span class="doing-good-placeholder-label">Photo 3</span>
-              <span class="doing-good-placeholder-hint">Fern and Field</span>
-
-              <img src="assets/img/ff3.webp"
-                   alt="Fern and Field gallery photo 3"
-                   aria-describedby="ff3-caption"
-                   loading="lazy" hidden
-                   onload="this.hidden=false; this.parentElement.classList.add('has-photo'); this.parentElement.tabIndex=0"
-                   onerror="this.hidden=true">
-
-              <div class="project-gallery-overlay" id="ff3-caption">
-                Exploring simple, sustainable everyday practices.
-              </div>
-
-            </div>
-
-            <div class="doing-good-gallery-placeholder project-photo project-gallery-item">
-
-              <span class="doing-good-placeholder-label">Photo 4</span>
-              <span class="doing-good-placeholder-hint">Fern and Field</span>
-
-              <img src="assets/img/ff4.webp"
-                   alt="Fern and Field gallery photo 4"
-                   aria-describedby="ff4-caption"
-                   loading="lazy" hidden
-                   onload="this.hidden=false; this.parentElement.classList.add('has-photo'); this.parentElement.tabIndex=0"
-                   onerror="this.hidden=true">
-
-              <div class="project-gallery-overlay" id="ff4-caption">
-                Learning together through practical sustainability programmes.
-              </div>
-
-            </div>
-
-          </div>
-
-        </div>
-
-      </div>
-
-    </section>
-
-    <!-- =====================================================
-         PROJECT 06: FORUM THEATRE
-    ===================================================== -->
-
-    <section class="doing-good-new-section" id="project-ft">
-
-      <div class="container">
-
-        <h2 class="doing-good-section-title">
-          06. Forum Theatre: The Psychology of Sustainable Living
-        </h2>
-
-        <div class="doing-good-intro">
-
-          <p>Knowing about environmental issues does not always translate into sustainable behaviour. Through our forum theatre assembly shows, we incorporate participatory theatre into our education practice to explore the social and psychological factors that shape everyday choices.</p>
-
-          <p>This approach marks a shift towards psychosocial education for sustainable living, where learners are encouraged to consider not only what they can do for the environment, but also what influences their willingness and ability to act.</p>
-
-        </div>
-
-        <div class="doing-good-card">
-
-          <div class="doing-good-image-placeholder project-photo">
-
-            <span class="doing-good-placeholder-label">Project image</span>
-            <span class="doing-good-placeholder-hint">Forum Theatre</span>
-
-            <img src="assets/img/ftm.webp"
-                 alt="Forum theatre assembly show"
-                 loading="lazy" hidden
-                 onload="this.hidden=false; this.parentElement.classList.add('has-photo')"
-                 onerror="this.hidden=true">
-
-          </div>
-
-          <div class="doing-good-card-content">
-
-            <h3>Moving Beyond Awareness to Behaviour Change</h3>
-
-            <p>Forum theatre invites audiences to reflect on everyday situations, consider alternative responses and explore how individual choices, peer influence and social expectations affect behaviour.</p>
-
-            <h4>Project Focus</h4>
-
-            <ul>
-              <li>Psychosocial education for sustainable living</li>
-              <li>Reflection on values, choices and social influence</li>
-              <li>Participatory learning and behaviour change</li>
-            </ul>
-
-            <h4>Activities and Participation</h4>
-
-            <p>Assembly shows use relatable scenarios and audience participation to encourage discussion, reflection and consideration of alternative ways of responding to sustainability challenges.</p>
-
-          </div>
-
-        </div>
-
-        <!-- FORUM THEATRE GALLERY -->
-
-        <div class="doing-good-gallery">
-
-          <h3 class="doing-good-gallery-heading">Gallery</h3>
-
-          <p class="doing-good-gallery-intro">
-            A look at forum theatre in our environmental education practice.
-          </p>
-
-          <div class="doing-good-gallery-grid">
-
-            <div class="doing-good-gallery-placeholder project-photo project-gallery-item">
-
-              <span class="doing-good-placeholder-label">Photo 1</span>
-              <span class="doing-good-placeholder-hint">Forum Theatre</span>
-
-              <img src="assets/img/ft1.webp"
-                   alt="Forum theatre gallery photo 1"
-                   aria-describedby="ft1-caption"
-                   loading="lazy" hidden
-                   onload="this.hidden=false; this.parentElement.classList.add('has-photo'); this.parentElement.tabIndex=0"
-                   onerror="this.hidden=true">
-
-              <div class="project-gallery-overlay" id="ft1-caption">
-                Using forum theatre to explore everyday sustainability choices.
-              </div>
-
-            </div>
-
-            <div class="doing-good-gallery-placeholder project-photo project-gallery-item">
-
-              <span class="doing-good-placeholder-label">Photo 2</span>
-              <span class="doing-good-placeholder-hint">Forum Theatre</span>
-
-              <img src="assets/img/ft2.webp"
-                   alt="Forum theatre gallery photo 2"
-                   aria-describedby="ft2-caption"
-                   loading="lazy" hidden
-                   onload="this.hidden=false; this.parentElement.classList.add('has-photo'); this.parentElement.tabIndex=0"
-                   onerror="this.hidden=true">
-
-              <div class="project-gallery-overlay" id="ft2-caption">
-                Reflecting on the social factors that influence behaviour.
-              </div>
-
-            </div>
-
-            <div class="doing-good-gallery-placeholder project-photo project-gallery-item">
-
-              <span class="doing-good-placeholder-label">Photo 3</span>
-              <span class="doing-good-placeholder-hint">Forum Theatre</span>
-
-              <img src="assets/img/ft3.webp"
-                   alt="Forum theatre gallery photo 3"
-                   aria-describedby="ft3-caption"
-                   loading="lazy" hidden
-                   onload="this.hidden=false; this.parentElement.classList.add('has-photo'); this.parentElement.tabIndex=0"
-                   onerror="this.hidden=true">
-
-              <div class="project-gallery-overlay" id="ft3-caption">
-                Encouraging discussion through audience participation.
-              </div>
-
-            </div>
-
-            <div class="doing-good-gallery-placeholder project-photo project-gallery-item">
-
-              <span class="doing-good-placeholder-label">Photo 4</span>
-              <span class="doing-good-placeholder-hint">Forum Theatre</span>
-
-              <img src="assets/img/ft4.webp"
-                   alt="Forum theatre gallery photo 4"
-                   aria-describedby="ft4-caption"
-                   loading="lazy" hidden
-                   onload="this.hidden=false; this.parentElement.classList.add('has-photo'); this.parentElement.tabIndex=0"
-                   onerror="this.hidden=true">
-
-              <div class="project-gallery-overlay" id="ft4-caption">
-                Exploring alternatives to familiar responses and habits.
-              </div>
-
-            </div>
-
-          </div>
-
-        </div>
-
-      </div>
-
-    </section>
-
-  </main>
-
-  <!-- =====================================================
-       FOOTER
-  ===================================================== -->
-
-  <footer id="footer" class="footer footer-background">
-
+  <section class="doing-good-new-section projects-intro">
     <div class="container">
 
-      <img src="assets/img/tgeslogo.png"
-           width="300"
-           alt="The Good Earth School logo">
+      <h2 class="doing-good-section-title">From Learning to Doing</h2>
 
-      <br>
+      <p>At The Good Earth School, we believe that sustainability education extends beyond the classroom. Through our collaborations with educational institutions, youth groups and community partners, we seek to create opportunities for people to put their learning into practice and contribute to the communities around them.</p>
 
-      <div class="social-links d-flex justify-content-center"
-           style="padding: 20px;">
+      <p>Here are some of the projects that reflect our work across environmental education, youth development and community engagement.</p>
 
-        <a href="https://www.instagram.com/thegoodearthschoolsg">
-          <i class="bi bi-instagram"></i>
-        </a>
+    </div>
+  </section>
 
-        <a href="mailto:hello@thegoodearthschool.org" title="Email Us">
-          <i class="bi bi-envelope"></i>
-        </a>
+  <!-- =====================================================
+       PROJECT 01: ITE COLLEGE EAST
+  ===================================================== -->
 
-        <a href="https://www.linkedin.com/company/-tges/">
-          <i class="bi bi-linkedin"></i>
-        </a>
+  <section class="doing-good-new-section" id="project-ite">
+    <div class="container">
+
+      <h2 class="doing-good-section-title">
+        01. Plastic Micro-Recycling Zone at ITE College East's Makerspace
+      </h2>
+
+      <div class="doing-good-intro">
+
+        <p>We worked with ITE College East to set up a plastic micro-recycling zone, providing a space for students to explore what happens to plastic waste and how it can be given a second life.</p>
+
+        <p>The project kicked off with a faculty-wide engagement involving 42 classes. Each class participated in a 35-minute educational session combining an introductory talk with hands-on experiences using hand-crank extruders and arbor injectors to create carabiners, pens, plant pots and medals, with the medals designed in-house by ITE College East's School of Mechanical Engineering team.</p>
+
+        <p>The space was subsequently opened to all students, who could drop by and engage with our educators to learn more about plastic recycling. The initiative brings sustainability education onto campus, connecting classroom learning with hands-on opportunities to rethink waste, materials and everyday consumption.</p>
 
       </div>
 
-      <div class="container">
+      <div class="doing-good-card">
 
-        <div class="copyright">
-          <span>
-            Corporate | Media | Partnerships | Everything - Planet, Animals, Humans
-          </span>
+        <div class="doing-good-image-placeholder project-photo">
+
+          <span class="doing-good-placeholder-label">Project image</span>
+          <span class="doing-good-placeholder-hint">ITE College East</span>
+
+          <img src="assets/img/itecemakerspace.webp"
+               alt="ITE College East Makerspace"
+               onload="this.parentElement.classList.add('has-photo')"
+               onerror="this.hidden=true">
+
         </div>
 
-        <div class="credits">
+        <div class="doing-good-card-content">
 
-          <a href="mailto:hello@thegoodearthschool.org">
-            hello@thegoodearthschool.org
-          </a>
+          <h3>From Plastic Waste to New Possibilities</h3>
 
-          <hr>
+          <p>More than a space for making things, the makerspace is intended to support practical learning about the circular economy and encourage students to take ownership of environmental action.</p>
 
-          <span>
-            &copy; The Good Earth School. All Rights Reserved
-          </span>
+          <h4>Project Focus</h4>
+
+          <ul>
+            <li>Plastic recycling and the circular economy</li>
+            <li>Hands-on learning and creative problem-solving</li>
+            <li>Student ownership of campus sustainability</li>
+          </ul>
+
+          <h4>Activities and Participation</h4>
+
+          <p>Students explored small-scale plastic recycling through educational talks and hands-on making sessions, followed by opportunities to visit the micro-recycling zone and interact with our educators.</p>
+
+        </div>
+
+      </div>
+
+      <!-- ITE GALLERY -->
+
+      <div class="doing-good-gallery">
+
+        <h3 class="doing-good-gallery-heading">Gallery</h3>
+
+        <p class="doing-good-gallery-intro">
+          A look at the makerspace, its development and practical learning opportunities.
+        </p>
+
+        <div class="doing-good-gallery-grid">
+
+          <!-- ITE Photo 1 -->
+
+          <div class="doing-good-gallery-placeholder project-photo project-gallery-item">
+
+            <span class="doing-good-placeholder-label">Photo 1</span>
+            <span class="doing-good-placeholder-hint">ITE College East</span>
+
+            <img src="assets/img/ite1.webp"
+                 alt="ITE College East plastic recycling gallery photo 1"
+                 aria-describedby="ite1-caption"
+                 onload="this.parentElement.classList.add('has-photo'); this.parentElement.tabIndex=0"
+                 onerror="this.hidden=true">
+
+            <div class="project-gallery-overlay" id="ite1-caption">
+              Exploring how plastic waste can be given a second life.
+            </div>
+
+          </div>
+
+          <!-- ITE Photo 2 -->
+
+          <div class="doing-good-gallery-placeholder project-photo project-gallery-item">
+
+            <span class="doing-good-placeholder-label">Photo 2</span>
+            <span class="doing-good-placeholder-hint">ITE College East</span>
+
+            <img src="assets/img/ite2.webp"
+                 alt="ITE College East plastic recycling gallery photo 2"
+                 aria-describedby="ite2-caption"
+                 onload="this.parentElement.classList.add('has-photo'); this.parentElement.tabIndex=0"
+                 onerror="this.hidden=true">
+
+            <div class="project-gallery-overlay" id="ite2-caption">
+              Hands-on learning with small-scale plastic recycling equipment.
+            </div>
+
+          </div>
+
+          <!-- ITE Photo 3 -->
+
+          <div class="doing-good-gallery-placeholder project-photo project-gallery-item">
+
+            <span class="doing-good-placeholder-label">Photo 3</span>
+            <span class="doing-good-placeholder-hint">ITE College East</span>
+
+            <img src="assets/img/ite3.webp"
+                 alt="ITE College East plastic recycling gallery photo 3"
+                 aria-describedby="ite3-caption"
+                 onload="this.parentElement.classList.add('has-photo'); this.parentElement.tabIndex=0"
+                 onerror="this.hidden=true">
+
+            <div class="project-gallery-overlay" id="ite3-caption">
+              Turning recovered plastic into useful everyday products.
+            </div>
+
+          </div>
+
+          <!-- ITE Photo 4 -->
+
+          <div class="doing-good-gallery-placeholder project-photo project-gallery-item">
+
+            <span class="doing-good-placeholder-label">Photo 4</span>
+            <span class="doing-good-placeholder-hint">ITE College East</span>
+
+            <img src="assets/img/ite4.webp"
+                 alt="ITE College East plastic recycling gallery photo 4"
+                 aria-describedby="ite4-caption"
+                 onload="this.parentElement.classList.add('has-photo'); this.parentElement.tabIndex=0"
+                 onerror="this.hidden=true">
+
+            <div class="project-gallery-overlay" id="ite4-caption">
+              Making sustainability education accessible to students on campus.
+            </div>
+
+          </div>
 
         </div>
 
       </div>
 
     </div>
+  </section>
 
-  </footer>
 
-  <!-- Scroll Top -->
+  <!-- =====================================================
+       PROJECT 02: JAMES COOK UNIVERSITY MAKERSPACE
+  ===================================================== -->
 
-  <a href="#" id="scroll-top"
-     class="scroll-top d-flex align-items-center justify-content-center">
-    <i class="bi bi-arrow-up-short"></i>
-  </a>
+  <section class="doing-good-new-section" id="project-jcu">
+    <div class="container">
 
-  <!-- Preloader -->
+      <h2 class="doing-good-section-title">
+        02. Sustainability Makerspace at James Cook University Singapore
+      </h2>
 
-  <div id="preloader"></div>
+      <div class="doing-good-intro">
 
-  <!-- Vendor JS Files -->
+        <p>At James Cook University Singapore, we supported the setting up of a makerspace to bring sustainability education and hands-on making into the university setting.</p>
 
-  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
-  <script src="assets/vendor/php-email-form/validate.js"></script>
-  <script src="assets/vendor/aos/aos.js"></script>
-  <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
-  <script src="assets/vendor/imagesloaded/imagesloaded.pkgd.min.js"></script>
-  <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
-  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
-  <script src="https://cdn.jsdelivr.net/npm/@srexi/purecounterjs/dist/purecounter_vanilla.js"></script>
+        <p>The space is intended to encourage students to rethink the materials they use, explore ways of reducing waste and put their ideas into practice.</p>
 
-  <script>
-    if (typeof PureCounter !== 'undefined') {
-      new PureCounter();
-    }
-  </script>
+        <p>Afterwhich, the students brought their learning out of the campus, to the community!</p>
 
-  <!-- Main JS File -->
+      </div>
 
-  <script src="assets/js/main.js"></script>
+      <div class="doing-good-card">
 
-</body>
+        <div class="doing-good-image-placeholder project-photo">
 
-</html>
+          <span class="doing-good-placeholder-label">Project image</span>
+          <span class="doing-good-placeholder-hint">JCU Makerspace</span>
+
+          <img src="assets/img/jcum.webp"
+               alt="Sustainability Makerspace at James Cook University Singapore"
+               onload="this.parentElement.classList.add('has-photo')"
+               onerror="this.hidden=true">
+
+        </div>
+
+        <div class="doing-good-card-content">
+
+          <h3>Creating Space for Sustainable Ideas</h3>
+
+          <p>By providing a space for experimentation and collaboration, the makerspace creates opportunities for students to connect environmental learning with practical action.</p>
+
+          <h4>Project Focus</h4>
+
+          <ul>
+            <li>Sustainable making and resource recovery</li>
+            <li>Student-led experimentation and collaboration</li>
+            <li>Practical environmental education on campus</li>
+          </ul>
+
+          <h4>Activities and Participation</h4>
+
+          <p>The project supports the development of a shared learning space where students can explore sustainable materials, upcycling and ideas for campus initiatives.</p>
+
+        </div>
+
+      </div>
+
+      <!-- JCU MAKERSPACE GALLERY -->
+
+      <div class="doing-good-gallery">
+
+        <h3 class="doing-good-gallery-heading">Gallery</h3>
+
+        <p class="doing-good-gallery-intro">
+          A look at the development of the makerspace and its role in campus learning.
+        </p>
+
+        <div class="doing-good-gallery-grid">
+
+          <!-- JCU Photo 1 -->
+
+          <div class="doing-good-gallery-placeholder project-photo project-gallery-item">
+
+            <span class="doing-good-placeholder-label">Photo 1</span>
+            <span class="doing-good-placeholder-hint">JCU Makerspace</span>
+
+            <img src="assets/img/jcu1.webp"
+                 alt="JCU Makerspace gallery photo 1"
+                 aria-describedby="jcu1-caption"
+                 onload="this.parentElement.classList.add('has-photo'); this.parentElement.tabIndex=0"
+                 onerror="this.hidden=true">
+
+            <div class="project-gallery-overlay" id="jcu1-caption">
+              Creating a shared space for sustainable making.
+            </div>
+
+          </div>
+
+          <!-- JCU Photo 2 -->
+
+          <div class="doing-good-gallery-placeholder project-photo project-gallery-item">
+
+            <span class="doing-good-placeholder-label">Photo 2</span>
+            <span class="doing-good-placeholder-hint">JCU Makerspace</span>
+
+            <img src="assets/img/jcu2.webp"
+                 alt="JCU Makerspace gallery photo 2"
+                 aria-describedby="jcu2-caption"
+                 onload="this.parentElement.classList.add('has-photo'); this.parentElement.tabIndex=0"
+                 onerror="this.hidden=true">
+
+            <div class="project-gallery-overlay" id="jcu2-caption">
+              Exploring resource recovery and upcycling.
+            </div>
+
+          </div>
+
+          <!-- JCU Photo 3 -->
+
+          <div class="doing-good-gallery-placeholder project-photo project-gallery-item">
+
+            <span class="doing-good-placeholder-label">Photo 3</span>
+            <span class="doing-good-placeholder-hint">JCU Makerspace</span>
+
+            <img src="assets/img/jcu3.webp"
+                 alt="JCU Makerspace gallery photo 3"
+                 aria-describedby="jcu3-caption"
+                 onload="this.parentElement.classList.add('has-photo'); this.parentElement.tabIndex=0"
+                 onerror="this.hidden=true">
+
+            <div class="project-gallery-overlay" id="jcu3-caption">
+              Connecting environmental education with practical learning.
+            </div>
+
+          </div>
+
+          <!-- JCU Photo 4 -->
+
+          <div class="doing-good-gallery-placeholder project-photo project-gallery-item">
+
+            <span class="doing-good-placeholder-label">Photo 4</span>
+            <span class="doing-good-placeholder-hint">JCU Makerspace</span>
+
+            <img src="assets/img/jcu4.webp"
+                 alt="JCU Makerspace gallery photo 4"
+                 aria-describedby="jcu4-caption"
+                 onload="this.parentElement.classList.add('has-photo'); this.parentElement.tabIndex=0"
+                 onerror="this.hidden=true">
+
+            <div class="project-gallery-overlay" id="jcu4-caption">
+              Supporting student experimentation and collaboration.
+            </div>
+
+          </div>
+
+          <!-- JCU Photo 5 -->
+
+          <div class="doing-good-gallery-placeholder project-photo project-gallery-item">
+
+            <span class="doing-good-placeholder-label">Photo 5</span>
+            <span class="doing-good-placeholder-hint">JCU Makerspace</span>
+
+            <img src="assets/img/jcu5.webp"
+                 alt="JCU Makerspace gallery photo 5"
+                 aria-describedby="jcu5-caption"
+                 onload="this.parentElement.classList.add('has-photo'); this.parentElement.tabIndex=0"
+                 onerror="this.hidden=true">
+
+            <div class="project-gallery-overlay" id="jcu5-caption">
+              Supporting student experimentation and collaboration.
+            </div>
+
+          </div>
+
+          <!-- JCU Photo 6 -->
+
+          <div class="doing-good-gallery-placeholder project-photo project-gallery-item">
+
+            <span class="doing-good-placeholder-label">Photo 6</span>
+            <span class="doing-good-placeholder-hint">JCU Makerspace</span>
+
+            <img src="assets/img/jcu6.webp"
+                 alt="JCU Makerspace gallery photo 6"
+                 aria-describedby="jcu6-caption"
+                 onload="this.parentElement.classList.add('has-photo'); this.parentElement.tabIndex=0"
+                 onerror="this.hidden=true">
+
+            <div class="project-gallery-overlay" id="jcu6-caption">
+              Supporting student experimentation and collaboration.
+            </div>
+
+          </div>
+
+          <!-- JCU Photo 7 -->
+
+          <div class="doing-good-gallery-placeholder project-photo project-gallery-item">
+
+            <span class="doing-good-placeholder-label">Photo 7</span>
+            <span class="doing-good-placeholder-hint">JCU Makerspace</span>
+
+            <img src="assets/img/jcu7.webp"
+                 alt="JCU Makerspace gallery photo 7"
+                 aria-describedby="jcu7-caption"
+                 onload="this.parentElement.classList.add('has-photo'); this.parentElement.tabIndex=0"
+                 onerror="this.hidden=true">
+
+            <div class="project-gallery-overlay" id="jcu7-caption">
+              Supporting student experimentation and collaboration.
+            </div>
+
+          </div>
+
+          <!-- JCU Photo 8 -->
+
+          <div class="doing-good-gallery-placeholder project-photo project-gallery-item">
+
+            <span class="doing-good-placeholder-label">Photo 8</span>
+            <span class="doing-good-placeholder-hint">JCU Makerspace</span>
+
+            <img src="assets/img/jcu8.webp"
+                 alt="JCU Makerspace gallery photo 8"
+                 aria-describedby="jcu8-caption"
+                 onload="this.parentElement.classList.add('has-photo'); this.parentElement.tabIndex=0"
+                 onerror="this.hidden=true">
+
+            <div class="project-gallery-overlay" id="jcu8-caption">
+              Supporting student experimentation and collaboration.
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- =====================================================
+       PROJECT 03: JCU ENVIRONMENTAL CLUB
+  ===================================================== -->
+
+  <section class="doing-good-new-section" id="project-jcue">
+    <div class="container">
+
+      <h2 class="doing-good-section-title">
+        03. Beyond the Campus: Youth-led Environmental Action
+      </h2>
+
+      <div class="doing-good-intro">
+
+        <p>Our work with the environmental club at James Cook University Singapore extends beyond setting up a physical space. Together, we support opportunities for students to put their environmental interests into action both within and outside the campus.</p>
+
+        <p>Through these engagements, students can build confidence in sharing what they know, working with others and contributing to the wider community.</p>
+
+      </div>
+
+      <div class="doing-good-card">
+
+        <div class="doing-good-image-placeholder project-photo">
+
+          <span class="doing-good-placeholder-label">Project image</span>
+          <span class="doing-good-placeholder-hint">JCU Environmental Club</span>
+
+          <img src="assets/img/jcuem.webp"
+               alt="JCU Environmental Club community engagements"
+               onload="this.parentElement.classList.add('has-photo')"
+               onerror="this.hidden=true">
+
+        </div>
+
+        <div class="doing-good-card-content">
+
+          <h3>Taking Sustainability into the Community</h3>
+
+          <p>The collaboration aims to support youth ownership of environmental education by giving students opportunities to take part in the planning and delivery of sustainability initiatives.</p>
+
+          <h4>Project Focus</h4>
+
+          <ul>
+            <li>Youth-led environmental action</li>
+            <li>Campus and community engagement</li>
+            <li>Leadership and peer learning</li>
+          </ul>
+
+          <h4>Activities and Participation</h4>
+
+          <p>Engagements within the university and in the wider community provide opportunities for students to share sustainable practices and encourage others to participate.</p>
+
+        </div>
+
+      </div>
+
+      <!-- JCU ENVIRONMENTAL CLUB GALLERY -->
+
+      <div class="doing-good-gallery">
+
+        <h3 class="doing-good-gallery-heading">Gallery</h3>
+
+        <p class="doing-good-gallery-intro">
+          Moments from environmental engagements on campus and in the community.
+        </p>
+
+        <div class="doing-good-gallery-grid">
+
+          <div class="doing-good-gallery-placeholder project-photo project-gallery-item">
+
+            <span class="doing-good-placeholder-label">Photo 1</span>
+            <span class="doing-good-placeholder-hint">JCU Environmental Club</span>
+
+            <img src="assets/img/jcue1.webp"
+                 alt="JCU environmental engagement gallery photo 1"
+                 aria-describedby="jcue1-caption"
+                 onload="this.parentElement.classList.add('has-photo'); this.parentElement.tabIndex=0"
+                 onerror="this.hidden=true">
+
+            <div class="project-gallery-overlay" id="jcue1-caption">
+              Environmental engagement within the university campus.
+            </div>
+
+          </div>
+
+          <div class="doing-good-gallery-placeholder project-photo project-gallery-item">
+
+            <span class="doing-good-placeholder-label">Photo 2</span>
+            <span class="doing-good-placeholder-hint">JCU Environmental Club</span>
+
+            <img src="assets/img/jcue2.webp"
+                 alt="JCU environmental engagement gallery photo 2"
+                 aria-describedby="jcue2-caption"
+                 onload="this.parentElement.classList.add('has-photo'); this.parentElement.tabIndex=0"
+                 onerror="this.hidden=true">
+
+            <div class="project-gallery-overlay" id="jcue2-caption">
+              Encouraging youth-led environmental action.
+            </div>
+
+          </div>
+
+          <div class="doing-good-gallery-placeholder project-photo project-gallery-item">
+
+            <span class="doing-good-placeholder-label">Photo 3</span>
+            <span class="doing-good-placeholder-hint">JCU Environmental Club</span>
+
+            <img src="assets/img/jcue3.webp"
+                 alt="JCU environmental engagement gallery photo 3"
+                 aria-describedby="jcue3-caption"
+                 onload="this.parentElement.classList.add('has-photo'); this.parentElement.tabIndex=0"
+                 onerror="this.hidden=true">
+
+            <div class="project-gallery-overlay" id="jcue3-caption">
+              Sharing sustainable practices with the wider community.
+            </div>
+
+          </div>
+
+          <div class="doing-good-gallery-placeholder project-photo project-gallery-item">
+
+            <span class="doing-good-placeholder-label">Photo 4</span>
+            <span class="doing-good-placeholder-hint">JCU Environmental Club</span>
+
+            <img src="assets/img/jcue4.webp"
+                 alt="JCU environmental engagement gallery photo 4"
+                 aria-describedby="jcue4-caption"
+                 onload="this.parentElement.classList.add('has-photo'); this.parentElement.tabIndex=0"
+                 onerror="this.hidden=true">
+
+            <div class="project-gallery-overlay" id="jcue4-caption">
+              Building student leadership through environmental education.
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- =====================================================
+       PROJECT 04: THE KAMPUNG STUDIO
+  ===================================================== -->
+
+  <section class="doing-good-new-section" id="project-ks">
+    <div class="container">
+
+      <h2 class="doing-good-section-title">
+        04. The Kampung Studio: Upcycling Community Spaces
+      </h2>
+
+      <div class="doing-good-intro">
+
+        <p>The Kampung Studio brings people of different generations together to care for shared spaces through upcycling and community art. The project explores how materials that might otherwise be discarded can be used to create something meaningful for the community.</p>
+
+        <p>Working with community partners in Singapore, we seek to create opportunities for seniors, youths and other residents to contribute their ideas, skills and time towards shared projects.</p>
+
+      </div>
+
+      <div class="doing-good-card">
+
+        <div class="doing-good-image-placeholder project-photo">
+
+          <span class="doing-good-placeholder-label">Project image</span>
+          <span class="doing-good-placeholder-hint">The Kampung Studio</span>
+
+          <img src="assets/img/ksm.webp"
+               alt="The Kampung Studio community upcycling projects"
+               onload="this.parentElement.classList.add('has-photo')"
+               onerror="this.hidden=true">
+
+        </div>
+
+        <div class="doing-good-card-content">
+
+          <h3>Reimagining Spaces, Bringing People Together</h3>
+
+          <p>The project combines environmental sustainability with social connection, encouraging participants to see themselves as active contributors to the places they share.</p>
+
+          <h4>Project Focus</h4>
+
+          <ul>
+            <li>Intergenerational bonding and community participation</li>
+            <li>Upcycling and responsible use of materials</li>
+            <li>Care for shared community spaces</li>
+          </ul>
+
+          <h4>Activities and Participation</h4>
+
+          <p>Activities include furniture refurbishment, mural painting and community art, alongside opportunities for participants to contribute ideas and work together.</p>
+
+        </div>
+
+      </div>
+
+      <!-- THE KAMPUNG STUDIO GALLERY -->
+
+      <div class="doing-good-gallery">
+
+        <h3 class="doing-good-gallery-heading">Gallery</h3>
+
+        <p class="doing-good-gallery-intro">
+          A look at community spaces, shared making activities and the people behind the projects.
+        </p>
+
+        <div class="doing-good-gallery-grid">
+
+          <div class="doing-good-gallery-placeholder project-photo project-gallery-item">
+
+            <span class="doing-good-placeholder-label">Photo 1</span>
+            <span class="doing-good-placeholder-hint">The Kampung Studio</span>
+
+            <img src="assets/img/ks1.webp"
+                 alt="Kampung Studio gallery photo 1"
+                 aria-describedby="ks1-caption"
+                 onload="this.parentElement.classList.add('has-photo'); this.parentElement.tabIndex=0"
+                 onerror="this.hidden=true">
+
+            <div class="project-gallery-overlay" id="ks1-caption">
+              Giving discarded materials a new purpose.
+            </div>
+
+          </div>
+
+          <div class="doing-good-gallery-placeholder project-photo project-gallery-item">
+
+            <span class="doing-good-placeholder-label">Photo 2</span>
+            <span class="doing-good-placeholder-hint">The Kampung Studio</span>
+
+            <img src="assets/img/ks2.webp"
+                 alt="Kampung Studio gallery photo 2"
+                 aria-describedby="ks2-caption"
+                 onload="this.parentElement.classList.add('has-photo'); this.parentElement.tabIndex=0"
+                 onerror="this.hidden=true">
+
+            <div class="project-gallery-overlay" id="ks2-caption">
+              Exploring furniture refurbishment and creative upcycling.
+            </div>
+
+          </div>
+
+          <div class="doing-good-gallery-placeholder project-photo project-gallery-item">
+
+            <span class="doing-good-placeholder-label">Photo 3</span>
+            <span class="doing-good-placeholder-hint">The Kampung Studio</span>
+
+            <img src="assets/img/ks3.webp"
+                 alt="Kampung Studio gallery photo 3"
+                 aria-describedby="ks3-caption"
+                 onload="this.parentElement.classList.add('has-photo'); this.parentElement.tabIndex=0"
+                 onerror="this.hidden=true">
+
+            <div class="project-gallery-overlay" id="ks3-caption">
+              Connecting generations through shared community projects.
+            </div>
+
+          </div>
+
+          <div class="doing-good-gallery-placeholder project-photo project-gallery-item">
+
+            <span class="doing-good-placeholder-label">Photo 4</span>
+            <span class="doing-good-placeholder-hint">The Kampung Studio</span>
+
+            <img src="assets/img/ks4.webp"
+                 alt="Kampung Studio gallery photo 4"
+                 aria-describedby="ks4-caption"
+                 onload="this.parentElement.classList.add('has-photo'); this.parentElement.tabIndex=0"
+                 onerror="this.hidden=true">
+
+            <div class="project-gallery-overlay" id="ks4-caption">
+              Caring for shared spaces through community art.
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- =====================================================
+       PROJECT 05: FERN AND FIELD
+  ===================================================== -->
+
+  <section class="doing-good-new-section" id="project-ff">
+    <div class="container">
+
+      <h2 class="doing-good-section-title">
+        05. Fern and Field: Youth-led Sustainable Living
+      </h2>
+
+      <div class="doing-good-intro">
+
+        <p>In collaboration with Fern and Field, a youth ground-up group from Temasek Polytechnic, we worked with students to bring sustainable living education beyond the classroom through a series of community engagements.</p>
+
+        <p>The collaboration provides opportunities for youths to share practical knowledge, work with different communities and take ownership of environmental initiatives.</p>
+
+      </div>
+
+      <div class="doing-good-card">
+
+        <div class="doing-good-image-placeholder project-photo">
+
+          <span class="doing-good-placeholder-label">Project image</span>
+          <span class="doing-good-placeholder-hint">Fern and Field</span>
+
+          <img src="assets/img/ffm.webp"
+               alt="Fern and Field sustainable living programmes"
+               onload="this.parentElement.classList.add('has-photo')"
+               onerror="this.hidden=true">
+
+        </div>
+
+        <div class="doing-good-card-content">
+
+          <h3>Supporting Youth Ideas and Community Action</h3>
+
+          <p>Through the programme, we hope to support young people not only in learning about sustainability, but also in becoming active contributors to their communities.</p>
+
+          <h4>Project Focus</h4>
+
+          <ul>
+            <li>Youth-led sustainable living education</li>
+            <li>Community engagement and practical learning</li>
+            <li>Youth leadership and social responsibility</li>
+          </ul>
+
+          <h4>Activities and Participation</h4>
+
+          <p>Together, we conducted __ engagements through a series of sustainable living programmes, creating opportunities for participants to explore environmentally responsible everyday practices.</p>
+
+        </div>
+
+      </div>
+
+      <!-- FERN AND FIELD GALLERY -->
+
+      <div class="doing-good-gallery">
+
+        <h3 class="doing-good-gallery-heading">Gallery</h3>
+
+        <p class="doing-good-gallery-intro">
+          Highlights from the sustainable living programmes and youth-led community engagements.
+        </p>
+
+        <div class="doing-good-gallery-grid">
+
+          <div class="doing-good-gallery-placeholder project-photo project-gallery-item">
+
+            <span class="doing-good-placeholder-label">Photo 1</span>
+            <span class="doing-good-placeholder-hint">Fern and Field</span>
+
+            <img src="assets/img/ff1.webp"
+                 alt="Fern and Field gallery photo 1"
+                 aria-describedby="ff1-caption"
+                 onload="this.parentElement.classList.add('has-photo'); this.parentElement.tabIndex=0"
+                 onerror="this.hidden=true">
+
+            <div class="project-gallery-overlay" id="ff1-caption">
+              Sustainable living education with Fern and Field.
+            </div>
+
+          </div>
+
+          <div class="doing-good-gallery-placeholder project-photo project-gallery-item">
+
+            <span class="doing-good-placeholder-label">Photo 2</span>
+            <span class="doing-good-placeholder-hint">Fern and Field</span>
+
+            <img src="assets/img/ff2.webp"
+                 alt="Fern and Field gallery photo 2"
+                 aria-describedby="ff2-caption"
+                 onload="this.parentElement.classList.add('has-photo'); this.parentElement.tabIndex=0"
+                 onerror="this.hidden=true">
+
+            <div class="project-gallery-overlay" id="ff2-caption">
+              Supporting youth-led community engagement.
+            </div>
+
+          </div>
+
+          <div class="doing-good-gallery-placeholder project-photo project-gallery-item">
+
+            <span class="doing-good-placeholder-label">Photo 3</span>
+            <span class="doing-good-placeholder-hint">Fern and Field</span>
+
+            <img src="assets/img/ff3.webp"
+                 alt="Fern and Field gallery photo 3"
+                 aria-describedby="ff3-caption"
+                 onload="this.parentElement.classList.add('has-photo'); this.parentElement.tabIndex=0"
+                 onerror="this.hidden=true">
+
+            <div class="project-gallery-overlay" id="ff3-caption">
+              Exploring simple, sustainable everyday practices.
+            </div>
+
+          </div>
+
+          <div class="doing-good-gallery-placeholder project-photo project-gallery-item">
+
+            <span class="doing-good-placeholder-label">Photo 4</span>
+            <span class="doing-good-placeholder-hint">Fern and Field</span>
+
+            <img src="assets/img/ff4.webp"
+                 alt="Fern and Field gallery photo 4"
+                 aria-describedby="ff4-caption"
+                 onload="this.parentElement.classList.add('has-photo'); this.parentElement.tabIndex=0"
+                 onerror="this.hidden=true">
+
+            <div class="project-gallery-overlay" id="ff4-caption">
+              Learning together through practical sustainability programmes.
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- =====================================================
+       PROJECT 06: FORUM THEATRE
+  ===================================================== -->
+
+  <section class="doing-good-new-section" id="project-ft">
+    <div class="container">
+
+      <h2 class="doing-good-section-title">
+        06. Forum Theatre: The Psychology of Sustainable Living
+      </h2>
+
+      <div class="doing-good-intro">
+
+        <p>Knowing about environmental issues does not always translate into sustainable behaviour. Through our forum theatre assembly shows, we incorporate participatory theatre into our education practice to explore the social and psychological factors that shape everyday choices.</p>
+
+        <p>This approach marks a shift towards psychosocial education for sustainable living, where learners are encouraged to consider not only what they can do for the environment, but also what influences their willingness and ability to act.</p>
+
+      </div>
+
+      <div class="doing-good-card">
+
+        <div class="doing-good-image-placeholder project-photo">
+
+          <span class="doing-good-placeholder-label">Project image</span>
+          <span class="doing-good-placeholder-hint">Forum Theatre</span>
+
+          <img src="assets/img/ftm.webp"
+               alt="Forum theatre assembly show"
+               onload="this.parentElement.classList.add('has-photo')"
+               onerror="this.hidden=true">
+
+        </div>
+
+        <div class="doing-good-card-content">
+
+          <h3>Moving Beyond Awareness to Behaviour Change</h3>
+
+          <p>Forum theatre invites audiences to reflect on everyday situations, consider alternative responses and explore how individual choices, peer influence and social expectations affect behaviour.</p>
+
+          <h4>Project Focus</h4>
+
+          <ul>
+            <li>Psychosocial education for sustainable living</li>
+            <li>Reflection on values, choices and social influence</li>
+            <li>Participatory learning and behaviour change</li>
+          </ul>
+
+          <h4>Activities and Participation</h4>
+
+          <p>Assembly shows use relatable scenarios and audience participation to encourage discussion, reflection and consideration of alternative ways of responding to sustainability challenges.</p>
+
+        </div>
+
+      </div>
+
+      <!-- FORUM THEATRE GALLERY -->
+
+      <div class="doing-good-gallery">
+
+        <h3 class="doing-good-gallery-heading">Gallery</h3>
+
+        <p class="doing-good-gallery-intro">
+          A look at forum theatre in our environmental education practice.
+        </p>
+
+        <div class="doing-good-gallery-grid">
+
+          <div class="doing-good-gallery-placeholder project-photo project-gallery-item">
+
+            <span class="doing-good-placeholder-label">Photo 1</span>
+            <span class="doing-good-placeholder-hint">Forum Theatre</span>
+
+            <img src="assets/img/ft1.webp"
+                 alt="Forum theatre gallery photo 1"
+                 aria-describedby="ft1-caption"
+                 onload="this.parentElement.classList.add('has-photo'); this.parentElement.tabIndex=0"
+                 onerror="this.hidden=true">
+
+            <div class="project-gallery-overlay" id="ft1-caption">
+              Using forum theatre to explore everyday sustainability choices.
+            </div>
+
+          </div>
+
+          <div class="doing-good-gallery-placeholder project-photo project-gallery-item">
+
+            <span class="doing-good-placeholder-label">Photo 2</span>
+            <span class="doing-good-placeholder-hint">Forum Theatre</span>
+
+            <img src="assets/img/ft2.webp"
+                 alt="Forum theatre gallery photo 2"
+                 aria-describedby="ft2-caption"
+                 onload="this.parentElement.classList.add('has-photo'); this.parentElement.tabIndex=0"
+                 onerror="this.hidden=true">
+
+            <div class="project-gallery-overlay" id="ft2-caption">
+              Reflecting on the social factors that influence behaviour.
+            </div>
+
+          </div>
+
+          <div class="doing-good-gallery-placeholder project-photo project-gallery-item">
+
+            <span class="doing-good-placeholder-label">Photo 3</span>
+            <span class="doing-good-placeholder-hint">Forum Theatre</span>
+
+            <img src="assets/img/ft3.webp"
+                 alt="Forum theatre gallery photo 3"
+                 aria-describedby="ft3-caption"
+                 onload="this.parentElement.classList.add('has-photo'); this.parentElement.tabIndex=0"
+                 onerror="this.hidden=true">
+
+            <div class="project-gallery-overlay" id="ft3-caption">
+              Encouraging discussion through audience participation.
+            </div>
+
+          </div>
+
+          <div class="doing-good-gallery-placeholder project-photo project-gallery-item">
+
+            <span class="doing-good-placeholder-label">Photo 4</span>
+            <span class="doing-good-placeholder-hint">Forum Theatre</span>
+
+            <img src="assets/img/ft4.webp"
+                 alt="Forum theatre gallery photo 4"
+                 aria-describedby="ft4-caption"
+                 onload="this.parentElement.classList.add('has-photo'); this.parentElement.tabIndex=0"
+                 onerror="this.hidden=true">
+
+            <div class="project-gallery-overlay" id="ft4-caption">
+              Exploring alternatives to familiar responses and habits.
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+</main>
